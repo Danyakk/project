@@ -1,0 +1,22 @@
+.task-block {
+  margin-top: 30px;
+}
+
+.PersonalCard {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  background-color: #f3f3f3;
+  text-align: left;
+}
+
+.PersonalCard img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+}

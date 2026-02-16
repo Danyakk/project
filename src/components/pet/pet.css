@@ -1,0 +1,15 @@
+.pet-card {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #ccb0ff60;
+  text-align: left;
+}
+
+.pet-card img {
+  width: 100%;
+  height: 220px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}

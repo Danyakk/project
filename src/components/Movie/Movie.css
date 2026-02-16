@@ -1,0 +1,20 @@
+.Movie {
+  width: 400px;
+  border: 1px solid black;
+  text-align: center;
+  background-color: bisque;
+  border-radius: 10px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.movieContainer img {
+  height: 450px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.movieContainer {
+  display: flex;
+  justify-content: center;
+}

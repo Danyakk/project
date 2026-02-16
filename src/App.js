@@ -1,23 +1,17 @@
 import logo from './logo.svg';
 import './App.css';
+import { FavMovie } from './components/Movie/Movie'; 
+import { Person } from './components/personalPage/personalPage'; 
+import { ClockGroup } from './components/time/time';
+import { Group } from './components/pet/pet';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <FavMovie />
+      <Person />
+       <ClockGroup />
+       <Group/>
     </div>
   );
 }
